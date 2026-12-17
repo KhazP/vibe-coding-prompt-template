@@ -110,6 +110,7 @@ For the CLI route, ask your agent to run `npx vibeworkflow` in your app folder a
 | Handle AI tools, permissions, and sensitive data | [AI agent security](docs/ai/agent-security.md) |
 | Take a builder prototype into your own codebase | [Builder exit review](docs/workflow/builder-exit-review.md) |
 | Check the workflow output | [Golden path checklist](docs/workflow/golden-path-checklist.md) |
+| Reconcile PRD, `agent_docs/`, and code after several build slices | [Spec and memory drift check](docs/workflow/spec-drift-check.md) |
 | Find advanced guides and maintenance notes | [Docs index](docs/README.md) |
 
 ## Common questions
