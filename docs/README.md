@@ -16,6 +16,7 @@ Start with [Start a project](../README.md#start-a-project). Copy the full prompt
 | Need | Read |
 |------|------|
 | Starting from v0, Lovable, Bolt, Replit, or another builder | [Builder exit review](workflow/builder-exit-review.md) |
+| Keeping PRD, `agent_docs/`, `MEMORY.md`, and code aligned mid-build | [Spec and memory drift check](workflow/spec-drift-check.md) |
 | Choosing a build path (web MVP, OpenAI/Vercel/Cloudflare/Google AI, local, builder) | [Modern AI build paths](ai/build-paths.md) |
 | Adding product AI, RAG, memory, tool calls, or voice | [AI feature patterns](ai/feature-patterns.md) |
 | Letting AI read data, call tools, use MCP, or take actions | [AI agent security](ai/agent-security.md) |
