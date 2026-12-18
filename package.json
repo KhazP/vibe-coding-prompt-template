@@ -1,0 +1,24 @@
+{
+  "name": "vibe-coding-prompt-template",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "description": "Vibe Workflow prompts, templates, docs, examples, and the vibeworkflow CLI.",
+  "workspaces": [
+    "cli"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "npm --prefix cli run build",
+    "test:server": "node --test \"tests/*.test.mjs\"",
+    "test": "npm --prefix cli test && npm run test:server",
+    "lint": "node --check server.mjs && node --check lib/validation.mjs && node --check lib/storage.mjs && node --check lib/templates.mjs && node --check lib/gemini.mjs && node --check lib/export.mjs && node --check public/app.js && node --check public/markdown.js && node --check public/icons.js && npm --prefix cli run build"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0"
+  }
+}

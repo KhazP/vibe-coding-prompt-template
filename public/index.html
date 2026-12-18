@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Product Factory — Turn Ideas into Build-Ready Projects</title>
+    <meta name="description" content="Transform a software idea into a structured product brief, grounded research, PRD, technical architecture, and actionable development roadmap.">
+    <meta property="og:title" content="AI Product Factory">
+    <meta property="og:description" content="An AI-powered workspace turning raw ideas into build-ready PRDs, architectures, and phased development roadmaps.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <aside id="sidebar" class="sidebar" aria-label="Primary navigation">
+        <div class="sidebar-brand">
+          <a href="#/" class="brand-wordmark">AI Product Factory</a>
+          <button type="button" id="mobile-close-btn" class="icon-btn mobile-only" aria-label="Close navigation menu"></button>
+        </div>
+
+        <div class="sidebar-primary-action">
+          <button type="button" id="sidebar-new-project-btn" class="btn btn-primary btn-block"></button>
+        </div>
+
+        <nav class="sidebar-nav" id="sidebar-nav" aria-label="Workspace sections"></nav>
+
+        <div class="sidebar-footer">
+          <a href="/examples/first-project/" class="sidebar-footer-link">Reading List example</a>
+          <a href="/repo" class="sidebar-footer-link">Repository browser</a>
+        </div>
+      </aside>
+
+      <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+      <div class="workspace-column">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button type="button" id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open navigation menu"></button>
+            <nav id="breadcrumbs" class="breadcrumbs" aria-label="Breadcrumb"></nav>
+          </div>
+          <div id="topbar-actions" class="topbar-actions"></div>
+        </header>
+
+        <main id="main-content" class="main-content" tabindex="-1">
+          <div class="loading-skeleton">Loading workspace...</div>
+        </main>
+      </div>
+    </div>
+
+    <div id="modal-root" aria-live="polite"></div>
+    <div id="toast-root" class="toast-region" role="status" aria-live="polite"></div>
+
+    <noscript>
+      <p style="padding: 2rem; font-family: system-ui, sans-serif;">
+        Enable JavaScript to use AI Product Factory. You can still browse the
+        <a href="/repo">repository files</a> and <a href="/examples/first-project/">Reading List example</a>.
+      </p>
+    </noscript>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

@@ -27,3 +27,7 @@ Thumbs.db
 
 # Local tooling caches
 .claude/tsc-cache/
+
+# AI Product Factory local project storage
+.data/
+
