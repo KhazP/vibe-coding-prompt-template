@@ -1,0 +1,7 @@
+{
+  "name": "AI Product Factory",
+  "description": "Transform a product idea into a structured product brief, grounded research, PRD, technical architecture, and actionable development roadmap.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
